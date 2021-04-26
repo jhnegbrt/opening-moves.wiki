@@ -1,5 +1,6 @@
 ### Day 1
 * Complete full project proposal and receive project approval
+* Complete System Design and finalize library selection
 * Set up backend conenction with finnhub
 * Create front end skeleton, including anything needed for Vanilla Single Page Application
 ### Day 2
