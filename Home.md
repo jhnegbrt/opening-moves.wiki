@@ -1,3 +1,3 @@
 # Opening Moves
 
-Link Coming Soon
+Link Coming Soon!
