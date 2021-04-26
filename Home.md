@@ -5,7 +5,7 @@ Link Coming Soon!
 
 User Auth Modal
 
-[[wireframes/main_page.png]]
+[[https://github.com/jhnegbrt/OpeningMoves/blob/main/wireframes/main_page.png]]
 
 Dashboard
 
