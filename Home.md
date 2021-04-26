@@ -3,10 +3,9 @@
 Link Coming Soon!
 
 
-User Auth Modal
-
+## Main Page Display
 [[https://github.com/jhnegbrt/OpeningMoves/blob/main/wireframes/main_page.png]]
 
-Dashboard
+## System Design
 
-[[wireframes/system_design.png]]
+[[https://github.com/jhnegbrt/OpeningMoves/blob/main/wireframes/system_design.png]]
